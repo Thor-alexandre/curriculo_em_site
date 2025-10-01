@@ -1,0 +1,32 @@
+.caixa-formulario{
+
+    width: 300px;
+    margin: 100px;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+}
+
+.caixa-formulario label{
+
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.caixa-formulario button{
+
+    margin-top: 15px;
+    width: 100%;
+    padding: 10px;
+    background: purple;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.caixa-formulario button:hover{
+    background: darkgreen;
+}
